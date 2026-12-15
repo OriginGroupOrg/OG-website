@@ -6,6 +6,14 @@ One-page landing site for **Origin Group AB** (origingroup.se).
 - Pure static HTML + CSS, no build step, no dependencies
 - Links to Golf Coach and Beach Coach, contact via team@origingroup.se
 
+## Subpages
+
+- `/cosmobears/` (`cosmobears/index.html`) — CosmoBears: Asteroid Rescue landing page
+- `/cosmobears/support/` (`cosmobears/support/index.html`) — Support & FAQ
+- `/cosmobears/privacy/` (`cosmobears/privacy/index.html`) — Privacy Policy (used in Google Play Console)
+
+This repo is the single source of truth for the CosmoBears web pages. Keep `/cosmobears/*` free of cookies, analytics, and third-party fonts/scripts to match its privacy policy.
+
 ## Preview locally
 
 Open `index.html` directly in a browser, or serve it:
