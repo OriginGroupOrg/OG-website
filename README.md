@@ -8,11 +8,11 @@ One-page landing site for **Origin Group AB** (origingroup.se).
 
 ## Subpages
 
-- `/cosmobears/` (`cosmobears/index.html`) — CosmoBears: Asteroid Rescue landing page
-- `/cosmobears/support/` (`cosmobears/support/index.html`) — Support & FAQ
-- `/cosmobears/privacy/` (`cosmobears/privacy/index.html`) — Privacy Policy (used in Google Play Console)
+- `/bearonauts/` (`bearonauts/index.html`) — Bearonauts: Asteroid Rescue landing page
+- `/bearonauts/support/` (`bearonauts/support/index.html`) — Support & FAQ
+- `/bearonauts/privacy/` (`bearonauts/privacy/index.html`) — Privacy Policy (used in Google Play Console)
 
-This repo is the single source of truth for the CosmoBears web pages. Keep `/cosmobears/*` free of cookies, analytics, and third-party fonts/scripts to match its privacy policy.
+This repo is the single source of truth for the Bearonauts web pages. Keep `/bearonauts/*` free of cookies, analytics, and third-party fonts/scripts to match its privacy policy.
 
 ## Preview locally
 
